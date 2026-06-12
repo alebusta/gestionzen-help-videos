@@ -1,0 +1,50 @@
+# Node
+node_modules/
+package-lock.json
+
+# Debug / temp screenshots
+debug_*.png
+final_debug.png
+final_test.png
+final_test2.png
+test_click_coords.png
+
+# Debug scripts
+debug_*.js
+final_debug.js
+list_all_text.js
+list_all_visible_text.js
+list_links.js
+list_links_debug.js
+react_nav.js
+test_coords.js
+
+# Old recording scripts
+record_v2.js
+record_v3.js
+record_v4.js
+record_all.js
+record_confirm.js
+record_final.js
+record_scenes.js
+screenshot.js
+check_help.js
+
+# Old build
+build.sh
+
+# Generated TTS raw files
+tts/*.ogg
+tts/*.txt
+
+# Generated slides
+slides/
+
+# Temp scene captures
+scene2-comunidades.png
+scene3-nueva.png
+scene4-form.png
+
+# OS
+.DS_Store
+Thumbs.db
